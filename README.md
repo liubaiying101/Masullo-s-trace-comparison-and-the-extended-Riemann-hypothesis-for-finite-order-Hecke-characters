@@ -8,4 +8,4 @@ argument builds on OpenAI’s work on adelic comparison and the spectral geometr
 
 OpenAI Codex (GPT-6.3 Astra, Medium-Ultra) and Anthropic Claude (Fable 5.2 Medium-
 High) assisted with drafting, checking references, reasoning, and auditing. Lean formalization of
-the rational case is in progress.
+is in progress.
